@@ -1,0 +1,23 @@
+{
+  "name": "rfq-api-tests",
+  "version": "1.0.0",
+  "description": "Automated API tests for AI-powered RFQ product match",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": [
+    "qa",
+    "api",
+    "rfq",
+    "automation",
+    "jest",
+    "axios"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.7.0",
+    "jest": "^29.0.0"
+  }
+}
